@@ -7,19 +7,6 @@
   font-family: 'Nunito';
 }
 
-:root {
-  --primary-green: #10b981;
-  --primary-green-dark: #059669;
-  --primary-green-light: #d1fae5;
-  --accent-teal: #0d9488;
-  --accent-blue: #0ea5e9;
-  --text-dark: #1f2937;
-  --text-gray: #6b7280;
-  --bg-light: #f8fafc;
-  --card-bg: #ffffff;
-  --border-color: #e5e7eb;
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-  --gradient-green: linear-gradient(135deg, #10b981 0%, #0d9488 100%);
+html {
+  scroll-behavior: smooth;
 }

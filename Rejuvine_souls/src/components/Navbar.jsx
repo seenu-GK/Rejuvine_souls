@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { FiMenu, FiX, FiChevronDown } from 'react-icons/fi';
 import './Navbar.css';
-import gif from '../assets/IndiaTour/thumb.gif'
+import logo from '../assets/logo.png'
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -50,9 +50,9 @@ const Navbar = () => {
             className="logo"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <span className="logotext">Rejuvine</span>
-            <span className="logo-highlight">Souls</span>
-            <span className="logo-icon"><img src={gif}/></span>
+            {/* <span className="logotext">Rejuvine</span>
+            <span className="logo-highlight"> <br/>Souls</span> */}
+            <span className="logo-icon" ><img style={{width:'140px'}}src={logo}/></span>
           </Link>
 
           {/* Desktop Menu */}
@@ -86,49 +86,7 @@ const Navbar = () => {
                 </NavLink>
               </li>
               
-              {/* <li className="nav-item dropdown">
-                <span className="nav-link">
-                  Tours <FiChevronDown className="dropdown-icon" />
-                </span>
-                <div className="dropdown-menu">
-                  <NavLink 
-                    to="/indian-tour" 
-                    className="dropdown-item"
-                    onClick={handleNavClick}
-                  >
-                    Indian Tour
-                  </NavLink>
-                  <NavLink 
-                    to="/international-tour" 
-                    className="dropdown-item"
-                    onClick={handleNavClick}
-                  >
-                    International Tour
-                  </NavLink>
-                </div>
-              </li> */}
-              
-              {/* <li className="nav-item dropdown">
-                <span className="nav-link">
-                  Group Tours <FiChevronDown className="dropdown-icon" />
-                </span>
-                <div className="dropdown-menu">
-                  <NavLink 
-                    to="/group-tour-india" 
-                    className="dropdown-item"
-                    onClick={handleNavClick}
-                  >
-                    India Group Tour
-                  </NavLink>
-                  <NavLink 
-                    to="/group-tour-international" 
-                    className="dropdown-item"
-                    onClick={handleNavClick}
-                  >
-                    International Group Tour
-                  </NavLink>
-                </div>
-              </li> */}
+    
               
               <li className="nav-item">
                 <NavLink 
@@ -136,29 +94,20 @@ const Navbar = () => {
                   className="nav-link" 
                   onClick={handleNavClick}
                 >
-                  Cab Service
+                  Bike & Campaigns
                 </NavLink>
               </li>
               
+                   
               <li className="nav-item">
                 <NavLink 
-                  to="/about" 
+                  to="/flightbooking" 
                   className="nav-link" 
                   onClick={handleNavClick}
                 >
-                  About
+                  PassPort & Visa Process
                 </NavLink>
-              </li>
-              
-              <li className="nav-item">
-                <NavLink 
-                  to="/services" 
-                  className="nav-link" 
-                  onClick={handleNavClick}
-                >
-                  Services
-                </NavLink>
-              </li>
+              </li> 
               
               <li className="nav-item">
                 <NavLink 
@@ -184,3 +133,4 @@ const Navbar = () => {
 };
 
 export default Navbar;
+

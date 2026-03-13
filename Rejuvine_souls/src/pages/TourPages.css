@@ -1,12 +1,48 @@
 /* Hero Section */
-.tour-hero {
-    background: linear-gradient(135deg, #0fdf99 0%, #0d9488 100%);
-  color: white;
-  padding: 100px 20px 50px;
-  text-align: center;
+.ttour-hero{
   position: relative;
-  overflow: hidden;
+
+  background:
+  url("../assets/InternationalTour/eiffel.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 75px;
+  text-align: center;
+  color: white;
+  padding: 120px 20px 80px;
 }
+.tour-hero{
+  position: relative;
+
+  background:
+  url("../assets/IndiaTour/uttarakhand.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+  padding: 120px 20px 80px;
+  margin-top: 75px;
+}
+
 
 .tour-title {
   font-size: 3.5rem;
@@ -129,7 +165,7 @@
   position: absolute;
   top: 20px;
   right: 20px;
-  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+  background: #0d9488;
   color: white;
   padding: 6px 16px;
   border-radius: 20px;
@@ -146,7 +182,7 @@
 
 .indian-tour-card-title {
   font-size: 1.2rem;
-  color: red;
+  color: #0077ff;
   margin-bottom: 1px;
   font-weight: 800;
  
@@ -890,7 +926,7 @@ select {
   align-items: center;
   padding: 20px 30px;
   border-bottom: 1px solid #e5e7eb;
-  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  background: #0077ff;
   border-radius: 20px 20px 0 0;
 }
 
@@ -987,6 +1023,7 @@ select {
 
 .tour-inquiry-form {
   padding: 25px;
+  
 }
 
 .form-group {

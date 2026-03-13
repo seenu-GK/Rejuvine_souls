@@ -1,0 +1,410 @@
+
+
+/* HERO */
+
+.bc-hero{
+height:60vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+margin-top: 90px;
+}
+
+.bc-hero-overlay h1{
+font-size:48px;
+}
+
+/* BIKE GRID */
+
+.bc-bike-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.bc-bike-card{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.bc-bike-card:hover{
+transform:translateY(-6px);
+}
+
+.bc-bike-icon{
+font-size:40px;
+color:#0077ff;
+margin-bottom:10px;
+}
+
+.bc-price{
+display:block;
+margin-top:10px;
+font-weight:600;
+color:#0077ff;
+}
+
+/* CAMP */
+
+.bc-camp-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.bc-camp-card{
+background:#f8fafc;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+/* GEAR */
+
+.bc-gear-section{
+background:#f1f5f9;
+padding:80px 0;
+}
+
+.bc-gear-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.bc-gear-item{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* ROUTES */
+
+.bc-route-card{
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.bc-difficulty{
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+margin-left:10px;
+}
+
+.bc-easy{background:#bbf7d0;}
+.bc-medium{background:#fde68a;}
+.bc-hard{background:#fecaca;}
+
+/* CTA */
+
+.bc-cta{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.bc-btn{
+margin-top:20px;
+padding:14px 30px;
+background:#0077ff;
+border:none;
+border-radius:6px;
+color:white;
+cursor:pointer;
+}
+
+
+/* Trail Routes Section */
+.adventure-outdoors__trails {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.adventure-outdoors__routes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.adventure-outdoors__route-card {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.adventure-outdoors__route-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, transparent 50%, var(--primary-color) 50%);
+  opacity: 0.1;
+}
+
+.adventure-outdoors__route-card:hover {
+  transform: translateX(10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.adventure-outdoors__route-title {
+  font-size: 1.5rem;
+  color: var(--dark-bg);
+  margin-bottom: 1rem;
+}
+
+.adventure-outdoors__route-location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.adventure-outdoors__location-icon {
+  font-size: 1.2rem;
+}
+
+.adventure-outdoors__route-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #666;
+}
+
+.adventure-outdoors__difficulty {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+.adventure-outdoors__difficulty--easy {
+  background: rgba(46, 204, 113, 0.2);
+  color: #27ae60;
+}
+
+.adventure-outdoors__difficulty--medium {
+  background: rgba(241, 196, 15, 0.2);
+  color: #f39c12;
+}
+
+.adventure-outdoors__difficulty--hard {
+  background: rgba(231, 76, 60, 0.2);
+  color: #c0392b;
+}
+
+/* CTA Section */
+.adventure-outdoors__cta {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  text-align: center;
+  color: var(--text-light);
+}
+
+.adventure-outdoors__cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.adventure-outdoors__cta-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: fadeInUp 1s ease;
+}
+
+.adventure-outdoors__cta-text {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+  animation: fadeInUp 1s ease 0.2s both;
+}
+
+.adventure-outdoors__cta-button {
+  background: var(--secondary-color);
+  color: var(--text-light);
+  border: none;
+  padding: 1rem 3rem;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  animation: fadeInUp 1s ease 0.4s both;
+  position: relative;
+  overflow: hidden;
+}
+
+.adventure-outdoors__cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: 0.5s;
+}
+
+.adventure-outdoors__cta-button:hover {
+  background: var(--primary-color);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.adventure-outdoors__cta-button:hover::before {
+  left: 100%;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .adventure-outdoors__hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .adventure-outdoors__hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .adventure-outdoors__section-title {
+    font-size: 2rem;
+  }
+  
+  .adventure-outdoors__bike-grid,
+  .adventure-outdoors__camp-grid,
+  .adventure-outdoors__routes-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .adventure-outdoors__cta-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .adventure-outdoors__hero-overlay {
+    padding: 2rem;
+  }
+  
+  .adventure-outdoors__hero-title {
+    font-size: 2rem;
+  }
+  
+  .adventure-outdoors__gear-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== SECTION WRAPPER ===== */
+
+.bc-section{
+padding:90px 20px;
+position:relative;
+background:#ffffff;
+}
+
+/* section divider line */
+
+.bc-section::before{
+content:"";
+position:absolute;
+top:0;
+left:50%;
+transform:translateX(-50%);
+width:80px;
+height:4px;
+background:linear-gradient(90deg,#22c55e,#0ea5a4);
+border-radius:20px;
+}
+
+/* alternate background */
+
+.bc-section:nth-child(even){
+background:#f8fafc;
+}
+
+/* container */
+
+.bc-container{
+max-width:1200px;
+margin:auto;
+}
+
+/* section title */
+
+.bc-title{
+font-size:34px;
+font-weight:600;
+text-align:center;
+margin-bottom:50px;
+color:#1e293b;
+position:relative;
+}
+
+/* title underline */
+
+.bc-title::after{
+content:"";
+display:block;
+width:60px;
+height:3px;
+background:#22c55e;
+margin:12px auto 0;
+border-radius:10px;
+}
+
+/* responsive */
+
+@media (max-width:768px){
+
+.bc-section{
+padding:70px 15px;
+}
+
+.bc-title{
+font-size:26px;
+}
+
+}
