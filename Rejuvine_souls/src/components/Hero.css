@@ -1,0 +1,145 @@
+.rs-hero{
+  height:100vh;
+  position:relative;
+  overflow:hidden;
+  font-family:Montserrat, sans-serif;
+  color:white;
+  margin-top:75px;
+}
+
+.rs-hero-slide{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background-size:cover;
+  background-position:center;
+  opacity:0;
+  transform:scale(1.05);
+  transition:opacity 1.2s ease, transform 6s ease;
+}
+
+.rs-hero-active{
+  opacity:1;
+  transform:scale(1);
+  z-index:1;
+}
+
+.rs-hero-overlay{
+  position:absolute;
+  inset:0;
+  /* background:rgba(0,0,0,0.45); */
+  z-index:2;
+}
+
+/* NAVBAR */
+
+.rs-hero-nav{
+  position:absolute;
+  top:0;
+  width:100%;
+  padding:25px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:3;
+}
+
+.rs-hero-nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.rs-hero-nav-links li:hover{
+  color:#e8c97e;
+}
+
+.rs-hero-phone{
+  background:#e8c97e;
+  padding:8px 16px;
+  border-radius:30px;
+  color:black;
+}
+
+/* CONTENT */
+
+.rs-hero-content{
+  position:absolute;
+  left:8%;
+  top:50%;
+  transform:translateY(-50%);
+  max-width:600px;
+  z-index:3;
+}
+
+.rs-hero-content h1{
+  font-family:'Cormorant Garamond', serif;
+  font-size:64px;
+}
+
+.rs-hero-dynamic{
+  color:#e8c97e;
+}
+
+/* BUTTONS */
+
+.rs-hero-buttons{
+  display:flex;
+  gap:15px;
+  margin-top:25px;
+}
+
+.rs-hero-primary{
+  background:#e8c97e;
+  border:none;
+  padding:12px 24px;
+}
+
+.rs-hero-secondary{
+  background:transparent;
+  border:1px solid #e8c97e;
+  color:#e8c97e;
+  padding:12px 24px;
+}
+
+/* STATS */
+
+.rs-hero-stats{
+  display:flex;
+  gap:40px;
+  margin-top:40px;
+}
+
+.rs-hero-stats h3{
+  color:#e8c97e;
+}
+
+/* INDICATORS */
+
+.rs-hero-indicators{
+  position:absolute;
+  bottom:40px;
+  left:60px;
+  display:flex;
+  gap:10px;
+}
+
+.rs-hero-indicators span{
+  width:35px;
+  height:3px;
+  background:rgba(255,255,255,0.4);
+  cursor:pointer;
+}
+
+.rs-hero-indicator-active{
+  background:#e8c97e !important;
+}
+
+/* SCROLL */
+
+.rs-hero-scroll{
+  position:absolute;
+  bottom:40px;
+  right:40px;
+  writing-mode:vertical-rl;
+}

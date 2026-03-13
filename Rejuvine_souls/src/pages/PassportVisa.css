@@ -1,0 +1,223 @@
+.visa-page{
+font-family:Arial, sans-serif;
+color:#333;
+line-height:1.6;
+}
+
+/* HERO */
+
+.visa-hero{
+height:400px;
+background:url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.visa-hero-overlay{
+background:rgba(0,0,0,0.5);
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.visa-hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+
+/* VISA TYPES */
+
+.visa-types{
+padding:80px 10%;
+text-align:center;
+}
+
+.visa-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.visa-card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.visa-card:hover{
+transform:translateY(-6px);
+}
+
+.visa-icon{
+font-size:40px;
+color:#0077ff;
+margin-bottom:15px;
+}
+
+
+/* STEPS */
+
+.visa-steps{
+padding:80px 10%;
+background:#f7f9fc;
+text-align:center;
+}
+
+.steps-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+}
+
+.step-item{
+text-align:center;
+width:150px;
+}
+
+.step-number{
+background:#0077ff;
+color:white;
+width:40px;
+height:40px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+margin-bottom:10px;
+}
+
+.step-icon{
+font-size:26px;
+color:#0077ff;
+margin-bottom:10px;
+}
+
+
+/* DOCUMENTS */
+
+.visa-documents{
+padding:80px 10%;
+text-align:center;
+}
+
+.docs-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.doc-item{
+display:flex;
+align-items:center;
+gap:10px;
+background:#f7f7f7;
+padding:15px;
+border-radius:8px;
+}
+
+.doc-icon{
+color:green;
+}
+
+
+/* COUNTRY GUIDE */
+
+.visa-country{
+padding:80px 10%;
+text-align:center;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:30px;
+}
+
+th,td{
+padding:15px;
+border-bottom:1px solid #ddd;
+}
+
+.badge{
+background:#0077ff;
+color:white;
+padding:5px 12px;
+border-radius:20px;
+font-size:13px;
+}
+
+
+/* FAQ */
+
+.visa-faq{
+padding:80px 10%;
+background:#f7f9fc;
+}
+
+.faq-item{
+margin-bottom:15px;
+border-radius:8px;
+overflow:hidden;
+}
+
+.faq-question{
+background:#0077ff;
+color:white;
+padding:15px;
+cursor:pointer;
+}
+
+.faq-answer{
+background:white;
+padding:15px;
+}
+
+
+/* CTA */
+
+.visa-cta{
+padding:80px 10%;
+text-align:center;
+background:#0077ff;
+color:white;
+}
+
+.visa-cta button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:white;
+color:#0077ff;
+font-weight:bold;
+border-radius:30px;
+cursor:pointer;
+}
+
+.visa-cta button:hover{
+background:#f2f2f2;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.visa-hero h1{
+font-size:32px;
+}
+
+.steps-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
